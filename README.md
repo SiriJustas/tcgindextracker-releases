@@ -48,12 +48,12 @@ https://github.com/SiriJustas/tcgindextracker-releases/releases/download/pokemon
 ## Yu-Gi-Oh! Latest Publish
 
 - Game: yugioh
-- Valuation date: 2026-12-07
+- Valuation date: 2026-12-08
 - Current release: yugioh-current
 - History releases: yugioh-history-2026
 - Manifest asset count: 20
 - Data config hash: d98111d23e6d59c6beb20cf7cd2c9f18d9b575ecc62b2b782d1fac006754c26c
-- Publish input hash: 48a9a3c98edc2395d87d2363b4a1a8027a25b25279f61c5803b8d989c8b6c6ed
+- Publish input hash: 522663f20082fc818fb9bdbb8535c0f923f64537eddfbfda7a6c0f302431fa69
 
 Start from:
 
