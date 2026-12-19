@@ -10,12 +10,12 @@ If you like my work, you can ☕ [buy me a coffee](https://ko-fi.com/sirijus).
 ## MTG Latest Publish
 
 - Game: mtg
-- Valuation date: 2026-12-18
+- Valuation date: 2026-12-19
 - Current release: mtg-current
 - History releases: mtg-history-2026
 - Manifest asset count: 20
-- Data config hash: 8deaa399de97f3a8aac48ec30a879869949d5f04f845ecd4e5c1d96a5280c3db
-- Publish input hash: 86946c2ea7f9fa8bc74c987541ba1fd7d250087bc708a1d84f8563de57be6850
+- Data config hash: c1304e24085865e3988b1aac08a78bd1ada77329c40a93a15c2b7ee4ef8903f4
+- Publish input hash: cd92200f5b0470a5ad5a0d5670f7aaa729a6ac6435c52d9a330b0668c1c44a34
 
 Start from:
 
