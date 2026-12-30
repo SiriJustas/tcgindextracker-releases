@@ -29,12 +29,12 @@ https://github.com/SiriJustas/tcgindextracker-releases/releases/download/mtg-cur
 ## Pokemon Latest Publish
 
 - Game: pokemon
-- Valuation date: 2026-12-29
+- Valuation date: 2026-12-30
 - Current release: pokemon-current
 - History releases: pokemon-history-2026
 - Manifest asset count: 20
-- Data config hash: 70bbd0942b1a3eedf36193c15fb2b510321b6c0b1799e2d4d54882cd1dce35e9
-- Publish input hash: c5fe968a3acc783730179af264c6a94f2b22dc6bd32ca548022dde017137b8fa
+- Data config hash: 095af0f3bc7ef1f91260ffee11cf64a114c08ddee283dcef4ddd4aaf74d10f61
+- Publish input hash: b0799c1aa51507801b9ded39f5f3701004277fb4561ac279eb58d70d456f5eb4
 
 Start from:
 
