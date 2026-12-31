@@ -67,12 +67,12 @@ https://github.com/SiriJustas/tcgindextracker-releases/releases/download/yugioh-
 ## One Piece Latest Publish
 
 - Game: onepiece
-- Valuation date: 2026-12-30
+- Valuation date: 2026-12-31
 - Current release: onepiece-current
 - History releases: onepiece-history-2026
 - Manifest asset count: 20
-- Data config hash: afcbc5da2e6e12dc8b304be29872898c42607c7c68a5bb8a3adc606256f790c6
-- Publish input hash: b579958a10103a60ba388cdfa65cce412a701f9db580eca4fae00e7360d48209
+- Data config hash: d33abeee0796e80ef3221be725644cf6d345c4704ec20b5341506273e8ac173a
+- Publish input hash: 7ab224f25e53d48d096e3b214f4ddbe7827dde248841579ee994c82427d005cd
 
 Start from:
 
